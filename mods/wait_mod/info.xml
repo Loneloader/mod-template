@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mod>
+    <id>wait_mod</id>
+    <name>Wait Block</name>
+    <description>Adiciona um bloco de espera para testar a funcionalidade de wait/bloqueio</description>
+    <version>1.0</version>
+    <minModLoaderVersion>1.0</minModLoaderVersion>
+</mod>
